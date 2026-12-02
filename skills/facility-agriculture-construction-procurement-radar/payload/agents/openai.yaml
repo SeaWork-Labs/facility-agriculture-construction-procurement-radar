@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "设施农业建设招投标商机雷达"
+display_name_en: "Facility Agriculture Construction Procurement Radar"
+short_description: "查询设施种植、设施养殖、设施渔业及产地配套建设商机"
+description: "查询设施农业建设招采线索，按农业生产业态和成套设施交付证据区分主体建设、待核验综合项目、设备服务与普通房建仓储、单独农资、孤立设备及泛农业噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $facility-agriculture-construction-procurement-radar 查询设施农业建设商机，并保留农业业态、规模产能、主体结构、工艺设备、环境环保、金额及验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天设施农业建设项目，先看第1页。"
+  - "查云南设施种植、育苗温室和工厂化养殖设施建设商机。"
+  - "分析近6个月设施农业建设中标线索，说明业态、建设范围和金额口径。"
+examples_en:
+  - "Find nationwide facility-agriculture construction opportunities from the past 30 days, starting with page one."
+  - "Find protected cropping, nursery greenhouse and intensive farming facility projects in Yunnan."
+  - "Analyze six months of facility-agriculture awards and state production type, scope and amount bases."
+interface:
+  display_name: "设施农业建设招投标商机雷达"
+  short_description: "查询设施种植、设施养殖、设施渔业及产地配套建设商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $facility-agriculture-construction-procurement-radar 查询设施农业建设商机。"
